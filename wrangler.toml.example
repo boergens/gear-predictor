@@ -1,0 +1,15 @@
+# Cloudflare Pages: the static site in site/, the API in functions/, data in D1.
+name = "gear-predictor"
+pages_build_output_dir = "site"
+compatibility_date = "2026-09-01"
+
+[vars]
+# Who may create an account: "invite" (needs the INVITE_CODE secret), "open" or "closed".
+SIGNUP = "invite"
+MAX_USERS = "100"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gear-predictor"
+database_id = "00000000-0000-0000-0000-000000000000" # from `wrangler d1 create gear-predictor`
+migrations_dir = "migrations"

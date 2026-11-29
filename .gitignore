@@ -1,0 +1,9 @@
+# Cloudflare: the real settings (they name the live database), local secrets, wrangler's cache
+wrangler.toml
+.dev.vars
+.wrangler/
+
+# notes about one particular machine or deployment
+*.local.md
+
+node_modules/

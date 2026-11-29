@@ -1,0 +1,6 @@
+{
+  "note": "Test account for trying the site on the local dev server only (wrangler pages dev). Not a real account anywhere.",
+  "email": "tester@example.test",
+  "password": "local-test-password-1",
+  "invite": "local-invite"
+}

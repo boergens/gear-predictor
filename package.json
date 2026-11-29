@@ -1,0 +1,10 @@
+{
+  "name": "gear-predictor",
+  "private": true,
+  "type": "module",
+  "description": "What to wear for a run or ride, learned from your own log. Cloudflare Pages + D1, no dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "serve": "wrangler pages dev --port 8931 --ip 127.0.0.1"
+  }
+}

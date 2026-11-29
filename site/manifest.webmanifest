@@ -1,0 +1,10 @@
+{
+  "name": "Gear Predictor",
+  "short_name": "Gear",
+  "description": "What to wear for a run or ride, learned from your own log.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f3ee",
+  "theme_color": "#0c6b68",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

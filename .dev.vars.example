@@ -1,0 +1,3 @@
+# Local secrets for `wrangler pages dev`. Copy to .dev.vars.
+# Only needed when SIGNUP = "invite" in wrangler.toml.
+INVITE_CODE=local-invite
