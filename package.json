@@ -1,6 +1,7 @@
 {
   "name": "gear-predictor",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "What to wear for a run or ride, learned from your own log. Cloudflare Pages + D1, no dependencies.",
   "scripts": {

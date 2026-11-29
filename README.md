@@ -154,3 +154,8 @@ tests/*.test.mjs                  node --test, no dependencies
 - **Spreadsheet import guesses.** It reads columns by their headers and shows a preview before
   importing; an unusual sheet may need its columns assigned by hand.
 - **No language model.** The prediction is the fitted statistical model described above.
+
+## License
+
+[MIT](LICENSE). Weather data comes from [Open-Meteo](https://open-meteo.com/) under CC BY 4.0 and
+is not part of this repository.
